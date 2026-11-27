@@ -99,7 +99,7 @@ echo "[PASS] 6. Hapus Jadwal Mengajar berhasil.\n";
 $pdo->prepare("DELETE FROM slot_konsultasi WHERE id_dosen = :id AND hari = 'Jumat' AND jam_mulai = '23:35:00'")->execute([':id' => $idDosen]);
 
 $insSlot = $pdo->prepare("INSERT INTO slot_konsultasi (id_dosen, hari, jam_mulai, jam_selesai, jenis, catatan, aktif)
-                          VALUES (:id, 'Jumat', '23:35:00', '23:45:00', 'bimbingan', 'Bimbingan Skripsi Bab 4', 1)");
+                          VALUES (:id, 'Jumat', '23:35:00', '23:45:00', 'bimbingan', 'Bimbingan materi kuliah', 1)");
 $insSlot->execute([':id' => $idDosen]);
 $slotId = (int)$pdo->lastInsertId();
 

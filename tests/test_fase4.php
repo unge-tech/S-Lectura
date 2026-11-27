@@ -95,7 +95,7 @@ if (count($jadwalDosen) > 0) {
     echo "[FAIL] 6. Jadwal mengajar dosen kosong/gagal dimuat.\n";
 }
 
-// 7. Uji Pengambilan Slot Konsultasi & Bimbingan TA Dosen
+// 7. Uji Pengambilan Slot Konsultasi & Bimbingan Dosen
 $stmtK = $pdo->prepare("SELECT * FROM slot_konsultasi WHERE id_dosen = :id AND jenis = 'konsultasi' AND aktif = 1");
 $stmtK->execute([':id' => $dosenId]);
 $konsulDosen = $stmtK->fetchAll();
@@ -105,7 +105,7 @@ $stmtB->execute([':id' => $dosenId]);
 $bimbinganDosen = $stmtB->fetchAll();
 
 if (count($konsulDosen) > 0 && count($bimbinganDosen) > 0) {
-    echo "[PASS] 7. Slot konsultasi (" . count($konsulDosen) . ") dan bimbingan TA (" . count($bimbinganDosen) . ") berhasil dimuat.\n";
+    echo "[PASS] 7. Slot konsultasi (" . count($konsulDosen) . ") dan bimbingan (" . count($bimbinganDosen) . ") berhasil dimuat.\n";
 } else {
     echo "[FAIL] 7. Slot konsultasi/bimbingan gagal dimuat.\n";
 }

@@ -266,7 +266,7 @@ require_once __DIR__ . '/../includes/header.php';
                 <h2 class="fw-bold text-white mb-0"><?= $totalBimbingan ?> <span class="fs-6 fw-normal">Slot</span></h2>
                 <div class="mt-2">
                     <a href="<?= BASE_URL ?>/dosen/slot.php" class="text-white text-decoration-none small fw-semibold">
-                        Kelola Bimbingan <i class="bi bi-arrow-right ms-1"></i>
+                        Kelola Slot <i class="bi bi-arrow-right ms-1"></i>
                     </a>
                 </div>
             </div>

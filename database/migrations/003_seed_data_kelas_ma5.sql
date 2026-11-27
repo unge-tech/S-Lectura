@@ -201,7 +201,7 @@ INSERT INTO `status_ketersediaan` (`id`, `id_dosen`, `status`, `catatan`, `berla
 -- Slot: Senin 09:00-10:30 (konsultasi), Kamis 11:00-12:30 (bimbingan)
 INSERT INTO `slot_konsultasi` (`id`, `id_dosen`, `hari`, `jam_mulai`, `jam_selesai`, `jenis`, `catatan`, `aktif`) VALUES
 (1,  1, 'Senin',  '09:00:00', '10:30:00', 'konsultasi', '[DUMMY] Konsultasi akademik & KRS semester aktif', 1),
-(2,  1, 'Kamis',  '11:00:00', '12:30:00', 'bimbingan',  '[DUMMY] Bimbingan Tugas Akhir & Proyek Mandiri',  1),
+(2,  1, 'Kamis',  '11:00:00', '12:30:00', 'bimbingan',  '[DUMMY] Bimbingan akademik dan proyek',  1),
 
 -- D2 (Dwirgo): mengajar Senin 07:30-08:20, 13:00-19:00; Selasa 13:00-15:00; Jumat 09:00-11:00
 -- Slot: Rabu 09:00-11:00 (konsultasi), Kamis 09:00-10:30 (bimbingan)
@@ -226,7 +226,7 @@ INSERT INTO `slot_konsultasi` (`id`, `id_dosen`, `hari`, `jam_mulai`, `jam_seles
 -- D6 (Kurniawan): mengajar Rabu 07:00-07:50, 15:00-17:00; Kamis 07:00-07:50; Jumat 13:30-15:30
 -- Slot: Senin 10:00-12:00 (konsultasi), Selasa 10:00-12:00 (bimbingan)
 (11, 6, 'Senin',  '10:00:00', '12:00:00', 'konsultasi', '[DUMMY] Konsultasi Keamanan Sistem & E-Bisnis',   1),
-(12, 6, 'Selasa', '10:00:00', '12:00:00', 'bimbingan',  '[DUMMY] Bimbingan Proyek Akhir & Skripsi',        1);
+(12, 6, 'Selasa', '10:00:00', '12:00:00', 'bimbingan',  '[DUMMY] Bimbingan mata kuliah',        1);
 
 SET FOREIGN_KEY_CHECKS = 1;
 

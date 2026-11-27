@@ -91,7 +91,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <div class="mb-3">
     <h4 class="fw-bold text-dark mb-1">Menu Administrasi</h4>
-    <p class="text-secondary small mb-0">Akun mahasiswa dan dosen dikelola langsung oleh admin jurusan sesuai cakupannya.</p>
+    <p class="text-secondary small mb-0">Profil akademik mahasiswa dan dosen dikelola admin jurusan; menu Semua Akun menyediakan penghapusan permanen lintas peran dan jurusan.</p>
 </div>
 <div class="row g-3">
     <div class="col-md-6 col-xl-3">
@@ -101,6 +101,16 @@ require_once __DIR__ . '/../includes/header.php';
                 <h6 class="fw-bold text-dark mb-1">Admin Jurusan</h6>
                 <p class="small text-muted mb-3">Buat akun, atur cakupan jurusan, reset sandi, dan status akun.</p>
                 <span class="btn btn-sm btn-outline-success">Kelola Admin <i class="bi bi-arrow-right ms-1"></i></span>
+            </div>
+        </a>
+    </div>
+    <div class="col-md-6 col-xl-3">
+        <a href="<?= BASE_URL ?>/admin/akun.php" class="card card-custom border-0 shadow-sm h-100 text-decoration-none">
+            <div class="card-body p-4">
+                <span class="d-inline-flex p-3 rounded-4 bg-danger bg-opacity-10 text-danger fs-3 mb-3"><i class="bi bi-person-x"></i></span>
+                <h6 class="fw-bold text-dark mb-1">Semua Akun</h6>
+                <p class="small text-muted mb-3">Cari akun lintas peran dan jurusan. Penghapusan ikut menghapus data terkait.</p>
+                <span class="btn btn-sm btn-outline-danger">Kelola Semua Akun <i class="bi bi-arrow-right ms-1"></i></span>
             </div>
         </a>
     </div>

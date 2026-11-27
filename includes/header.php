@@ -120,6 +120,11 @@ if ($user) {
                         </a>
                     </li>
                     <li class="nav-item">
+                        <a class="nav-link <?= $activePage === 'accounts' ? 'active' : '' ?>" href="<?= BASE_URL ?>/admin/akun.php">
+                            <i class="bi bi-person-x me-1"></i>Semua Akun
+                        </a>
+                    </li>
+                    <li class="nav-item">
                         <a class="nav-link <?= $activePage === 'jurusan' ? 'active' : '' ?>" href="<?= BASE_URL ?>/admin/jurusan.php">
                             <i class="bi bi-buildings me-1"></i>Master Jurusan
                         </a>
@@ -143,6 +148,11 @@ if ($user) {
                     <li class="nav-item">
                         <a class="nav-link <?= $activePage === 'mahasiswa-jurusan' ? 'active' : '' ?>" href="<?= BASE_URL ?>/admin/mahasiswa.php">
                             <i class="bi bi-person-vcard me-1"></i>Pilih Prodi & Pengguna
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link <?= $activePage === 'accounts' ? 'active' : '' ?>" href="<?= BASE_URL ?>/admin/akun.php">
+                            <i class="bi bi-person-x me-1"></i>Semua Akun
                         </a>
                     </li>
                     <li class="nav-item">

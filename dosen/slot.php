@@ -318,7 +318,7 @@ require_once __DIR__ . '/../includes/header.php';
                     <div class="mb-3">
                         <label for="catatan_slot" class="form-label fw-semibold small text-secondary">Catatan / Petunjuk (Opsional)</label>
                         <input type="text" class="form-control" id="catatan_slot" name="catatan" 
-                               placeholder="Contoh: Membawa lembar asistensi / Bab 3 proposal" maxlength="255">
+                               placeholder="Contoh: Topik yang akan dikonsultasikan atau dibimbing" maxlength="255">
                     </div>
 
                     <div class="form-check form-switch mt-2">

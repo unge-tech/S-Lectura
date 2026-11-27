@@ -395,7 +395,7 @@ INSERT INTO `status_ketersediaan` (`id`, `id_dosen`, `status`, `catatan`, `berla
 INSERT INTO `slot_konsultasi` (`id`, `id_dosen`, `hari`, `jam_mulai`, `jam_selesai`, `jenis`, `catatan`, `aktif`) VALUES
 -- D1 (Reza)
 (1,  1, 'Senin',  '09:00:00', '10:30:00', 'konsultasi', '[DUMMY] Konsultasi akademik & KRS semester aktif', 1),
-(2,  1, 'Kamis',  '11:00:00', '12:30:00', 'bimbingan',  '[DUMMY] Bimbingan Tugas Akhir & Proyek Mandiri',  1),
+(2,  1, 'Kamis',  '11:00:00', '12:30:00', 'bimbingan',  '[DUMMY] Bimbingan akademik dan proyek',  1),
 -- D2 (Dwirgo)
 (3,  2, 'Rabu',   '09:00:00', '11:00:00', 'konsultasi', '[DUMMY] Konsultasi materi & tugas kuliah',        1),
 (4,  2, 'Kamis',  '09:00:00', '10:30:00', 'bimbingan',  '[DUMMY] Bimbingan PKU & Proyek Akhir',            1),
@@ -410,4 +410,4 @@ INSERT INTO `slot_konsultasi` (`id`, `id_dosen`, `hari`, `jam_mulai`, `jam_seles
 (10, 5, 'Kamis',  '10:30:00', '12:00:00', 'bimbingan',  '[DUMMY] Bimbingan PKU & laporan proyek mandiri',  1),
 -- D6 (Kurniawan)
 (11, 6, 'Senin',  '10:00:00', '12:00:00', 'konsultasi', '[DUMMY] Konsultasi Keamanan Sistem & E-Bisnis',   1),
-(12, 6, 'Selasa', '10:00:00', '12:00:00', 'bimbingan',  '[DUMMY] Bimbingan Proyek Akhir & Skripsi',        1);
+(12, 6, 'Selasa', '10:00:00', '12:00:00', 'bimbingan',  '[DUMMY] Bimbingan mata kuliah',        1);

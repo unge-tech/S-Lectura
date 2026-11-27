@@ -1,7 +1,7 @@
 # S-LECTURA: Smart Lecturer Availability System
 **Politeknik Negeri Lampung (POLINELA)**
 
-S-LECTURA adalah sistem informasi terpusat berbasis web yang menampilkan jadwal mengajar perkuliahan, slot konsultasi, slot bimbingan tugas akhir, dan status ketersediaan dosen secara mandiri (*self-managed*). Sistem ini dirancang untuk menyelesaikan permasalahan mahasiswa yang sering datang ke ruang dosen tanpa kepastian kehadiran.
+S-LECTURA adalah sistem informasi terpusat berbasis web yang menampilkan jadwal mengajar perkuliahan, slot konsultasi, slot bimbingan, dan status ketersediaan dosen secara mandiri (*self-managed*). Sistem ini dirancang untuk menyelesaikan permasalahan mahasiswa yang sering datang ke ruang dosen tanpa kepastian kehadiran.
 
 ---
 
@@ -114,7 +114,7 @@ Seed baru menyediakan akun demo berikut. Semua akun demo wajib mengganti sandi p
 | Mahasiswa | `DEMO0001`-`DEMO0034` atau `mahasiswa01@example.test`-`mahasiswa34@example.test` | `123456` |
 
 ### Administrator, admin jurusan, dan notifikasi
-Administrator utama hanya mengelola akun **Admin Jurusan** (termasuk cakupan jurusan dan status akun), master jurusan/program studi, serta melihat laporan agregat seluruh kampus. Administrator utama tidak mengelola akun mahasiswa/dosen atau jadwal dosen. Admin jurusan memilih program studi pada halaman **Pilih Prodi & Pengguna** dan dapat menambahkan akun dengan dua cara: mengisi formulir **Tambah Manual** untuk satu akun, atau mengimpor banyak akun sekaligus dari Excel. Untuk impor, pilih jenis data **Mahasiswa** atau **Dosen**, lalu unduh template Excel khusus untuk jenis tersebut (maksimal 500 baris). Template mahasiswa berisi `nama`, `email`, `npm`; template dosen berisi `nama`, `email`, `nidn_nip`. Kedua cara divalidasi sebelum perubahan disimpan. Password awal untuk akun baru maupun reset semua peran adalah `123456`, wajib diganti saat login pertama/berikutnya. Formatkan NPM/NIDN sebagai teks di Excel untuk menjaga angka nol di depan. Admin jurusan dapat mengedit nama/email mahasiswa dan data akun dosen (nama, email, NIDN/NIP), serta mereset password kedua peran ke `123456`. Bidang keahlian diisi dan diperbarui sendiri oleh dosen melalui profilnya. Akun mahasiswa maupun dosen dapat dinonaktifkan atau diaktifkan kembali. Penonaktifan mencegah login tanpa menghapus profil; riwayat pertemuan tetap tersimpan, dan jadwal dosen juga tetap tersimpan. Laporan admin utama bersifat agregat lintas jurusan; admin jurusan hanya dapat melihat laporan sesuai cakupan jurusannya. Jadwal dan permintaan pertemuan dosen tetap dikelola oleh dosen.
+Administrator utama mengelola akun **Admin Jurusan** (termasuk cakupan jurusan dan status akun), master jurusan/program studi, serta laporan agregat seluruh kampus. Admin jurusan memilih program studi pada halaman **Pilih Prodi & Pengguna** dan dapat membuat akun mahasiswa/dosen manual atau mengimpor maksimal 500 baris dari Excel. Template mahasiswa berisi `nama`, `email`, `npm`; template dosen berisi `nama`, `email`, `nidn_nip`. Admin jurusan dapat mengedit data mahasiswa/dosen dan mereset sandi; bidang keahlian diperbarui sendiri oleh dosen. Kedua peran admin juga memiliki menu **Semua Akun** untuk mencari dan menghapus permanen akun lintas peran dan jurusan. Penghapusan akun menghapus profil serta data terkait, termasuk jadwal, slot, notifikasi, dan riwayat pertemuan; akun sendiri dan administrator aktif terakhir dilindungi. Penonaktifan berbeda dari penghapusan: akun nonaktif tidak dapat login, tetapi profil, jadwal, dan riwayat tetap tersimpan. Laporan admin jurusan tetap dibatasi pada cakupan jurusannya. Jadwal dan permintaan pertemuan dosen tetap dikelola oleh dosen.
 
 Pendaftaran mandiri mahasiswa tidak tersedia. Akun mahasiswa dan dosen dibuat oleh admin jurusan, baik dengan formulir manual untuk satu akun maupun impor data massal per program studi. S-LECTURA mendukung konsultasi akademik dan bimbingan umum; layanan Tugas Akhir dikelola di sistem terpisah.
 
@@ -176,12 +176,13 @@ s-lectura/
 │   ├── index.php                 # Dashboard dosen: status aktif, quick update, agenda hari ini
 │   ├── jadwal.php                # Kelola jadwal milik dosen (Termin 1/2, anti-bentrok)
 │   ├── jadwal-import.php         # Import Excel jadwal dosen sendiri
-│   ├── slot.php                  # Kelola slot konsultasi & bimbingan TA
+│   ├── slot.php                  # Kelola slot konsultasi & bimbingan
 │   ├── pertemuan.php             # Kelola janji dan rekap pertemuan dosen
 │   └── profil.php                # Edit profil, keahlian, upload foto, ganti sandi
 ├── admin/
 │   ├── index.php                 # Dashboard metrik statistik kampus
 │   ├── users.php                 # Manajemen akun dan penetapan admin jurusan
+│   ├── akun.php                  # Pencarian dan penghapusan permanen lintas peran
 │   ├── mahasiswa.php             # Pemilihan prodi dan impor akun mahasiswa/dosen
 │   ├── jadwal-import.php         # Import Excel multi-dosen terbatas per jurusan admin
 │   ├── dosen.php                 # Master data dosen & penugasan prodi
